@@ -1,5 +1,5 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <style name="Theme.MusicApp" parent="android:Theme.MaterialComponents.DayNight.NoActionBar">
+    <style name="Theme.MusicApp" parent="android:Theme.Light.NoActionBar">
         <item name="android:windowBackground">@android:color/transparent</item>
     </style>
 </resources>
